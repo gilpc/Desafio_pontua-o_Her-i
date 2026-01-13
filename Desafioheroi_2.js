@@ -1,5 +1,5 @@
 let nomeHeroi = "Robozão";
-const pontuacao = prompt("Digite a pontuação") 
+let pontuacao = 90000
 let nivel = " ";
 
 if (pontuacao < 1000) {
